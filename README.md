@@ -24,5 +24,6 @@ I work on **deployable low-precision inference**: low-bit quantization, model co
 
 ## Links
 
+- [Academic Homepage](https://zhaohui-xu.github.io/)
 - [ORCID](https://orcid.org/0009-0003-8334-6903)
 - [Email](mailto:xuzhh12025@shanghaitech.edu.cn)
